@@ -9,8 +9,8 @@ function Navbar() {
       <div className="nav-links">
         <Link to="/">Home</Link>
 
-        <Link to="/books/Fiction">
-          Browse Books
+        <Link to="/books/all">
+            Browse Books
         </Link>
 
         <Link to="/add-book">

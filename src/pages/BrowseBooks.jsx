@@ -14,7 +14,8 @@ function BrowseBooks() {
   const filteredBooks = books.filter((book) => {
 
     const matchesCategory =
-      book.category.toLowerCase() === category.toLowerCase()
+    category.toLowerCase() === "all" ||
+    book.category.toLowerCase() === category.toLowerCase()
 
     const matchesSearch =
       book.title.toLowerCase().includes(search.toLowerCase()) ||
