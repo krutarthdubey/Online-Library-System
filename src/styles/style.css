@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+.navbar {
+  background-color: #333;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+.container {
+  padding: 20px;
+}
+
+.categories {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.categories a {
+  background-color: #333;
+  color: white;
+  padding: 10px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.book-list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.book-card {
+  background-color: white;
+  padding: 15px;
+  width: 220px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px gray;
+}
+
+.book-card a {
+  text-decoration: none;
+  color: blue;
+}
