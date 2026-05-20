@@ -28,7 +28,7 @@ function Home() {
 
       <div className="book-list">
 
-        {books.map((book) => (
+        {books.slice(0, 3).map((book) => (
           <div className="book-card" key={book.id}>
 
             <h3>{book.title}</h3>
