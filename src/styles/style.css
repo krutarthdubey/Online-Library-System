@@ -55,3 +55,11 @@ body {
   text-decoration: none;
   color: blue;
 }
+
+.search-bar {
+  padding: 10px;
+  width: 300px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  border: 1px solid gray;
+}
